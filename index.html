@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Make Money — Telegram Mini App</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="ads.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="card">
+      <h2>Make Money — Telegram Mini App</h2>
+      <div class="small">Earn by watching ads</div>
+    </header>
+
+    <main class="grid two">
+      <section class="card">
+        <h3>User Panel</h3>
+        <div id="tg-status" class="small">Initializing...</div>
+        <input id="user-name" readonly />
+        <div class="small">User ID: <span id="user-id">—</span></div>
+        <br>
+        <div class="small">Balance: $<span id="balance">0.00</span></div>
+        <br>
+        <button class="btn" id="task-ad">📺 Watch Rewarded Ad (+$0.10)</button>
+        <button class="btn ghost" id="reward-int">Rewarded Interstitial (+$0.10)</button>
+        <button class="btn ghost" id="task-link">Open Offer Link</button>
+        <div id="ad-status" class="small">Ready…</div>
+      </section>
+
+      <aside class="card">
+        <h3>Withdraw Settings</h3>
+        <select id="payout-method">
+          <option value="bkash">bKash</option>
+          <option value="nagad">Nagad</option>
+          <option value="binance">Binance</option>
+        </select>
+        <button class="btn" id="save-settings">Save Settings</button>
+      </aside>
+    </main>
+  </div>
+</body>
+</html>
